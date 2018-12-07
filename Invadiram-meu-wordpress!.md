@@ -47,3 +47,19 @@ Success: WordPress installation verifies against checksums.
 ### Verify checksums for given WordPress version
 `$ wp core verify-checksums --version=4.0`
 Success: WordPress installation verifies against checksums.
+
+
+## Ação 2 - Busque por funções suspeitas nos arquivos php dos temas ou plugins
+
+`file_put_contents`
+
+`file_get_contents`
+
+`filectime`
+
+`touch`
+
+`ini_set('display_errors', 0);`
+
+`error_reporting(0);`
+
