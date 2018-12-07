@@ -6,24 +6,8 @@ Use algum repositório git para ter um backup do seu tema ou plugin ou ainda da 
 Ferramentas 
 * wp-cli
 
-## Ação 2 - Busque por funções suspeitas nos arquivos php dos temas ou plugins
 
-`file_put_contents`
-
-`file_get_contents`
-
-`filectime`
-
-`touch`
-
-`ini_set('display_errors', 0);`
-
-`error_reporting(0);`
-
-`unlink`
-
-
-## Ação 3 - COMANDOS ÚTEIS 
+## Ação 2 - COMANDOS ÚTEIS 
 
 Se você tem acesso SSH ao servidor, podemos buscar arquivos alterados nos últimos 2 dias. 
 
@@ -54,3 +38,26 @@ Now that you know how to use ‘grep’, we recommend that you use grep in combi
 Encontrar arquivos que não sejam de um determinado tipo
 
 `> find public_html/wp-content/uploads/ -type f -not -name "*.jpg" -not -name "*.png" -not -name "*.gif" -not -name "*.jpeg" >uploads-non-binary.log`
+
+## Ação 3 - Busque por funções suspeitas nos arquivos php dos temas ou plugins
+
+file_put_contents
+`> grep -irl "file_put_contents" *`
+
+file_get_contents
+`> grep -irl "file_get_contents" *`
+
+filectime
+`> grep -irl "filectime" *`
+
+touch
+`> grep -irl "touch" *`
+
+unlink
+`> grep -irl "unlink" *`
+
+ini_set('display_errors', 0)
+`> grep -irl "ini_set" *`
+
+error_reporting(0)
+`> grep -irl "error_reporting" *`
