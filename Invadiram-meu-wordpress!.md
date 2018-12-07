@@ -42,22 +42,29 @@ Encontrar arquivos que não sejam de um determinado tipo
 ## Ação 3 - Busque por funções suspeitas nos arquivos php dos temas ou plugins
 
 file_put_contents
+
 `> grep -irl "file_put_contents" *`
 
 file_get_contents
+
 `> grep -irl "file_get_contents" *`
 
 filectime
+
 `> grep -irl "filectime" *`
 
 touch
+
 `> grep -irl "touch" *`
 
 unlink
+
 `> grep -irl "unlink" *`
 
 ini_set('display_errors', 0)
+
 `> grep -irl "ini_set" *`
 
 error_reporting(0)
+
 `> grep -irl "error_reporting" *`
