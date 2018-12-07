@@ -5,7 +5,6 @@ Use algum repositório git para ter um backup do seu tema ou plugin ou ainda da 
 
 Ferramentas 
 * wp-cli
-* wordfence
 
 ## Ação 2 - Busque por funções suspeitas nos arquivos php dos temas ou plugins
 
