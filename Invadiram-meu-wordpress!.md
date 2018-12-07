@@ -6,4 +6,14 @@ Use algum repositório git para ter um backup do seu tema ou plugin ou ainda da 
 ### Instale o WP-CLI 
 É uma ferramenta de linha de comando para administração da sua instalação WordPress.
 
-`curl -O https://raw.githubusercontent.com/wp-cli/builds/gh-pages/phar/wp-cli.phar`
+`>curl -O https://raw.githubusercontent.com/wp-cli/builds/gh-pages/phar/wp-cli.phar`
+
+`>php wp-cli.phar --info`
+
+Ajuda muito se você copiar essa ferramenta para a área de binários:
+
+`>chmod +x wp-cli.phar`
+
+`>sudo mv wp-cli.phar /usr/local/bin/wp`
+
+
