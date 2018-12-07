@@ -63,3 +63,5 @@ Success: WordPress installation verifies against checksums.
 
 `error_reporting(0);`
 
+`unlink`
+
